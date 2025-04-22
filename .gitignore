@@ -1,0 +1,9 @@
+# V2R Match3 전용 Ignore 파일
+
+/[Dd]ata/
+/[Ee]xcel[Tt]able/
+/[Ss]cene/
+
+[Dd]ata.meta
+[Ee]xcel[Tt]able.meta
+[Ss]cene.meta
